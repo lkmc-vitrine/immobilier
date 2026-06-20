@@ -1,0 +1,1908 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LKMC Accompagnement Immobilier | Marion Chabert | Cognac · Angoulême · Charente</title>
+  <meta name="description" content="Marion Chabert, mandataire immobilier indépendante en Charente et Charente-Maritime. Vente, achat, estimation immobilière sur Cognac, Angoulême, Jarnac, Saintes et environs. Des solutions sur mesure !" />
+  <meta property="og:title" content="LKMC Accompagnement Immobilier | Marion Chabert" />
+  <meta property="og:description" content="Votre mandataire immobilier en Charente et Charente-Maritime. Des solutions sur mesure pour vendre, acheter ou estimer votre bien." />
+  <meta property="og:image" content="https://lkmc-accompagnement.com/og-image.jpg" />
+  <meta property="og:url" content="https://marionchabert-obimmo.github.io/obimmo-vitrine/" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* ============================================================
+       VARIABLES CSS — CHARTE LKMC ACCOMPAGNEMENT IMMOBILIER
+    ============================================================ */
+    :root {
+      --color-noir: #0A0A0A;
+      --color-or: #C4A35A;
+      --color-vert: #1D4A35;
+      --color-creme: #F7F5F0;
+      --color-blanc: #FFFFFF;
+      --color-anthracite: #3A3A3A;
+      --color-gris: #7A7A7A;
+      --color-gris-clair: #E8E8E8;
+      --font-titre: 'Cormorant Garamond', Georgia, serif;
+      --font-corps: 'Poppins', Arial, sans-serif;
+      --transition: 0.3s ease;
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-corps);
+      font-weight: 300;
+      color: var(--color-anthracite);
+      background: var(--color-blanc);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+
+    a { text-decoration: none; color: inherit; }
+
+    h1, h2, h3 { font-family: var(--font-titre); font-weight: 400; line-height: 1.2; }
+
+    /* ============================================================
+       NAVIGATION
+    ============================================================ */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: var(--color-noir);
+      padding: 0 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .navbar::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--color-or);
+    }
+
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .navbar-brand .brand-text {
+      font-family: var(--font-titre);
+      color: var(--color-blanc);
+      font-size: 17px;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+      line-height: 1.2;
+    }
+
+    .navbar-brand .brand-text span {
+      display: block;
+      font-family: var(--font-corps);
+      font-size: 9px;
+      font-weight: 300;
+      color: var(--color-or);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .logo-nav {
+      height: 44px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--font-corps);
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--color-gris);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover { color: var(--color-or); }
+
+    .nav-cta {
+      background: transparent;
+      color: var(--color-or) !important;
+      border: 1px solid var(--color-or);
+      padding: 8px 20px;
+      font-size: 10px !important;
+      letter-spacing: 2px !important;
+      transition: all var(--transition);
+    }
+
+    .nav-cta:hover {
+      background: var(--color-or) !important;
+      color: var(--color-noir) !important;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 1.5px;
+      background: var(--color-blanc);
+      transition: all var(--transition);
+    }
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    .hero {
+      min-height: 100vh;
+      background: var(--color-noir);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 40px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--color-or), transparent);
+    }
+
+    .hero-content {
+      max-width: 780px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-label {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-or);
+      margin-bottom: 28px;
+      display: block;
+    }
+
+    .hero-title {
+      font-family: var(--font-titre);
+      font-size: clamp(42px, 6vw, 78px);
+      font-weight: 300;
+      color: var(--color-blanc);
+      margin-bottom: 20px;
+      line-height: 1.08;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--color-or);
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-corps);
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--color-gris);
+      letter-spacing: 0.5px;
+      margin-bottom: 48px;
+      line-height: 1.8;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: var(--color-noir);
+      color: var(--color-or);
+      border: 1.5px solid var(--color-or);
+      padding: 16px 36px;
+      cursor: pointer;
+      transition: all var(--transition);
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background: var(--color-vert);
+      color: var(--color-blanc);
+      border-color: var(--color-vert);
+    }
+
+    .btn-secondary {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: transparent;
+      color: var(--color-gris);
+      border: 1px solid var(--color-gris);
+      padding: 16px 36px;
+      cursor: pointer;
+      transition: all var(--transition);
+      display: inline-block;
+    }
+
+    .btn-secondary:hover {
+      color: var(--color-blanc);
+      border-color: var(--color-blanc);
+    }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--color-gris);
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .hero-scroll::after {
+      content: "";
+      display: block;
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, var(--color-gris), transparent);
+    }
+
+    /* ============================================================
+       CHIFFRES CLÉS
+    ============================================================ */
+    .stats {
+      background: var(--color-creme);
+      padding: 60px 40px;
+      border-bottom: 1px solid var(--color-gris-clair);
+    }
+
+    .stats-grid {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 30px 20px;
+      border-right: 1px solid var(--color-gris-clair);
+    }
+
+    .stat-item:last-child { border-right: none; }
+
+    .stat-number {
+      font-family: var(--font-titre);
+      font-size: 48px;
+      font-weight: 300;
+      color: var(--color-or);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .stat-label {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--color-gris);
+    }
+
+    /* ============================================================
+       SECTION DIVIDER
+    ============================================================ */
+    .section-divider {
+      width: 50px;
+      height: 2px;
+      background: var(--color-or);
+      margin: 0 auto 30px;
+    }
+
+    /* ============================================================
+       SECTION — PRÉSENTATION
+    ============================================================ */
+    .about {
+      padding: 100px 40px;
+      background: var(--color-blanc);
+    }
+
+    .about-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-visual-frame {
+      width: 100%;
+      aspect-ratio: 4/5;
+      background: var(--color-creme);
+      border: 1px solid var(--color-gris-clair);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-visual-frame::before {
+      content: "";
+      position: absolute;
+      top: -1px; left: 24px; right: 24px;
+      height: 3px;
+      background: var(--color-or);
+    }
+
+    .about-visual-placeholder {
+      font-family: var(--font-titre);
+      font-size: 14px;
+      color: var(--color-gris);
+      letter-spacing: 1px;
+      font-style: italic;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .about-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: var(--color-noir);
+      color: var(--color-or);
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 18px 24px;
+      line-height: 1.6;
+      text-align: center;
+      border-left: 3px solid var(--color-or);
+    }
+
+    .about-text .section-tag {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-or);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .about-text h2 {
+      font-size: clamp(32px, 3.5vw, 48px);
+      font-weight: 300;
+      color: var(--color-noir);
+      margin-bottom: 28px;
+    }
+
+    .about-text p {
+      font-size: 14px;
+      color: var(--color-gris);
+      margin-bottom: 16px;
+      line-height: 1.9;
+    }
+
+    .about-values {
+      margin-top: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .about-value {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .about-value-line {
+      flex-shrink: 0;
+      width: 30px;
+      height: 1px;
+      background: var(--color-or);
+      margin-top: 11px;
+    }
+
+    .about-value-text {
+      font-family: var(--font-corps);
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--color-anthracite);
+    }
+
+    /* ============================================================
+       SECTION — SERVICES
+    ============================================================ */
+    .services {
+      background: var(--color-creme);
+      padding: 100px 40px;
+    }
+
+    .services-header {
+      text-align: center;
+      max-width: 580px;
+      margin: 0 auto 64px;
+    }
+
+    .services-header .section-tag {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-or);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .services-header h2 {
+      font-size: clamp(32px, 3.5vw, 46px);
+      font-weight: 300;
+      color: var(--color-noir);
+      margin-bottom: 20px;
+    }
+
+    .services-header p {
+      font-size: 14px;
+      color: var(--color-gris);
+    }
+
+    .services-grid {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--color-blanc);
+      padding: 44px 36px;
+      border-left: 3px solid var(--color-vert);
+      transition: all var(--transition);
+      position: relative;
+    }
+
+    .service-card::after {
+      content: "";
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 0;
+      background: var(--color-vert);
+      transition: height var(--transition);
+    }
+
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      margin-bottom: 28px;
+      color: var(--color-or);
+    }
+
+    .service-card h3 {
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--color-noir);
+      margin-bottom: 16px;
+    }
+
+    .service-card p {
+      font-size: 13px;
+      color: var(--color-gris);
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+
+    .service-link {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--color-vert);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: gap var(--transition);
+    }
+
+    .service-link:hover { gap: 14px; }
+    .service-link::after { content: "→"; }
+
+    /* ============================================================
+       SECTION — ESTIMATION CTA
+    ============================================================ */
+    .estimation-cta {
+      background: var(--color-noir);
+      padding: 100px 40px;
+      text-align: center;
+      position: relative;
+    }
+
+    .estimation-cta::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--color-or);
+    }
+
+    .estimation-cta::after {
+      content: "";
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--color-or);
+    }
+
+    .estimation-cta h2 {
+      font-family: var(--font-titre);
+      font-size: clamp(36px, 4vw, 56px);
+      font-weight: 300;
+      color: var(--color-blanc);
+      margin-bottom: 20px;
+    }
+
+    .estimation-cta h2 em {
+      font-style: italic;
+      color: var(--color-or);
+    }
+
+    .estimation-cta p {
+      font-family: var(--font-corps);
+      font-size: 14px;
+      color: var(--color-gris);
+      max-width: 520px;
+      margin: 0 auto 44px;
+      line-height: 1.8;
+    }
+
+    .estimation-badges {
+      display: flex;
+      gap: 32px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .est-badge {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--color-gris);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .est-badge::before {
+      content: "";
+      display: block;
+      width: 6px;
+      height: 6px;
+      background: var(--color-or);
+      border-radius: 50%;
+    }
+
+    /* ============================================================
+       SECTION — CALENDLY / RENDEZ-VOUS
+    ============================================================ */
+    .rdv-section {
+      background: var(--color-blanc);
+      padding: 100px 40px;
+    }
+
+    .rdv-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .rdv-text .section-tag {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-or);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .rdv-text h2 {
+      font-size: clamp(30px, 3vw, 44px);
+      font-weight: 300;
+      color: var(--color-noir);
+      margin-bottom: 20px;
+    }
+
+    .rdv-text p {
+      font-size: 14px;
+      color: var(--color-gris);
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+
+    .rdv-steps {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .rdv-step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      flex-shrink: 0;
+      font-family: var(--font-titre);
+      font-size: 28px;
+      font-weight: 300;
+      color: var(--color-or);
+      line-height: 1;
+      width: 36px;
+    }
+
+    .step-content h4 {
+      font-family: var(--font-corps);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--color-noir);
+      margin-bottom: 4px;
+    }
+
+    .step-content p {
+      font-size: 12px;
+      color: var(--color-gris);
+      margin-bottom: 0;
+      line-height: 1.6;
+    }
+
+    .calendly-embed {
+      background: var(--color-creme);
+      border: 1px solid var(--color-gris-clair);
+      border-left: 3px solid var(--color-or);
+      padding: 40px;
+      text-align: center;
+    }
+
+    .calendly-embed p {
+      font-size: 13px;
+      color: var(--color-gris);
+      margin-bottom: 24px;
+    }
+
+    /* ============================================================
+       SECTION — SECTEURS GÉOGRAPHIQUES
+    ============================================================ */
+    .secteurs {
+      background: var(--color-creme);
+      padding: 80px 40px;
+    }
+
+    .secteurs-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .secteurs-inner .section-tag {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-or);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .secteurs-inner h2 {
+      font-size: clamp(28px, 3vw, 42px);
+      font-weight: 300;
+      color: var(--color-noir);
+      margin-bottom: 48px;
+    }
+
+    .secteurs-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .secteur-pill {
+      font-family: var(--font-corps);
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--color-anthracite);
+      border: 1px solid var(--color-gris-clair);
+      padding: 10px 24px;
+      background: var(--color-blanc);
+      transition: all var(--transition);
+    }
+
+    .secteur-pill:hover, .secteur-pill.active {
+      background: var(--color-noir);
+      color: var(--color-or);
+      border-color: var(--color-noir);
+    }
+
+    /* ============================================================
+       SECTION — TÉMOIGNAGES
+    ============================================================ */
+    .temoignages {
+      background: var(--color-blanc);
+      padding: 100px 40px;
+    }
+
+    .temoignages-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+
+    .temoignages-header .section-tag {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-or);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .temoignages-header h2 {
+      font-size: clamp(30px, 3.5vw, 44px);
+      font-weight: 300;
+      color: var(--color-noir);
+    }
+
+    .temoignages-grid {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .temoignage-card {
+      background: var(--color-creme);
+      padding: 40px 36px;
+      border-top: 2px solid var(--color-or);
+      position: relative;
+    }
+
+    .temoignage-quote {
+      font-family: var(--font-titre);
+      font-size: 64px;
+      color: var(--color-or);
+      line-height: 0.6;
+      margin-bottom: 20px;
+      font-weight: 300;
+    }
+
+    .temoignage-text {
+      font-family: var(--font-titre);
+      font-size: 17px;
+      font-style: italic;
+      color: var(--color-anthracite);
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+
+    .temoignage-author {
+      border-top: 1px solid var(--color-gris-clair);
+      padding-top: 20px;
+    }
+
+    .temoignage-author strong {
+      display: block;
+      font-family: var(--font-corps);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--color-noir);
+      margin-bottom: 2px;
+    }
+
+    .temoignage-author span {
+      font-family: var(--font-corps);
+      font-size: 11px;
+      color: var(--color-gris);
+      font-weight: 300;
+    }
+
+    .stars {
+      color: var(--color-or);
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 6px;
+    }
+
+    /* ============================================================
+       SECTION — PARTENARIAT OBONTAUX
+    ============================================================ */
+    .partenaire {
+      background: var(--color-noir);
+      padding: 80px 40px;
+      position: relative;
+    }
+
+    .partenaire::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--color-or);
+    }
+
+    .partenaire-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .partenaire-text .section-tag {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-or);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .partenaire-text h2 {
+      font-family: var(--font-titre);
+      font-size: clamp(26px, 2.5vw, 38px);
+      font-weight: 300;
+      color: var(--color-blanc);
+      margin-bottom: 20px;
+    }
+
+    .partenaire-text p {
+      font-family: var(--font-corps);
+      font-size: 14px;
+      color: var(--color-gris);
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+
+    .partenaire-visual {
+      background: var(--color-anthracite);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-left: 3px solid var(--color-or);
+      padding: 48px 36px;
+      text-align: center;
+    }
+
+    .partenaire-logo-name {
+      font-family: var(--font-titre);
+      font-size: 28px;
+      color: var(--color-blanc);
+      margin-bottom: 8px;
+    }
+
+    .partenaire-logo-sub {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      color: var(--color-gris);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    .partenaire-divider {
+      width: 40px;
+      height: 1px;
+      background: var(--color-or);
+      margin: 0 auto 28px;
+    }
+
+    .partenaire-quote {
+      font-family: var(--font-titre);
+      font-size: 15px;
+      font-style: italic;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.7;
+    }
+
+    /* ============================================================
+       SECTION — CONTACT
+    ============================================================ */
+    .contact {
+      background: var(--color-creme);
+      padding: 100px 40px;
+    }
+
+    .contact-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+    }
+
+    .contact-text .section-tag {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-or);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .contact-text h2 {
+      font-size: clamp(28px, 3vw, 42px);
+      font-weight: 300;
+      color: var(--color-noir);
+      margin-bottom: 24px;
+    }
+
+    .contact-text p {
+      font-size: 14px;
+      color: var(--color-gris);
+      line-height: 1.8;
+      margin-bottom: 40px;
+    }
+
+    .contact-infos {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .ci-icon {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--color-or);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ci-icon svg {
+      width: 14px;
+      height: 14px;
+      color: var(--color-or);
+    }
+
+    .ci-text strong {
+      display: block;
+      font-family: var(--font-corps);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--color-noir);
+      margin-bottom: 2px;
+    }
+
+    .ci-text a, .ci-text span {
+      font-size: 14px;
+      color: var(--color-gris);
+      font-weight: 300;
+    }
+
+    .ci-text a:hover { color: var(--color-or); }
+
+    /* FORMULAIRE */
+    .contact-form {
+      background: var(--color-blanc);
+      padding: 48px 40px;
+      border-top: 3px solid var(--color-or);
+    }
+
+    .contact-form h3 {
+      font-family: var(--font-titre);
+      font-size: 24px;
+      font-weight: 400;
+      color: var(--color-noir);
+      margin-bottom: 28px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--color-anthracite);
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      border: 1px solid var(--color-gris-clair);
+      border-bottom: 2px solid var(--color-gris-clair);
+      background: var(--color-blanc);
+      font-family: var(--font-corps);
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--color-anthracite);
+      padding: 12px 14px;
+      outline: none;
+      transition: border-color var(--transition);
+      appearance: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-bottom-color: var(--color-or);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    .form-submit {
+      width: 100%;
+      font-family: var(--font-corps);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: var(--color-noir);
+      color: var(--color-or);
+      border: 1.5px solid var(--color-or);
+      padding: 16px;
+      cursor: pointer;
+      transition: all var(--transition);
+      margin-top: 8px;
+    }
+
+    .form-submit:hover {
+      background: var(--color-vert);
+      color: var(--color-blanc);
+      border-color: var(--color-vert);
+    }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    footer {
+      background: var(--color-noir);
+      color: var(--color-blanc);
+      border-top: 3px solid var(--color-or);
+      padding: 64px 40px 36px;
+    }
+
+    .footer-grid {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 60px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+
+    .footer-brand .brand-name {
+      font-family: var(--font-titre);
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--color-blanc);
+      margin-bottom: 4px;
+    }
+
+    .footer-brand .brand-tag {
+      font-family: var(--font-corps);
+      font-size: 9px;
+      color: var(--color-or);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .footer-brand p {
+      font-size: 12px;
+      color: var(--color-gris);
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-link {
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all var(--transition);
+      color: var(--color-gris);
+      font-size: 12px;
+    }
+
+    .social-link:hover {
+      border-color: var(--color-or);
+      color: var(--color-or);
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--color-or);
+      margin-bottom: 20px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-col ul li a {
+      font-family: var(--font-corps);
+      font-size: 12px;
+      font-weight: 300;
+      color: var(--color-gris);
+      transition: color var(--transition);
+    }
+
+    .footer-col ul li a:hover { color: var(--color-or); }
+
+    .footer-col address {
+      font-style: normal;
+      font-size: 12px;
+      color: var(--color-gris);
+      line-height: 2;
+    }
+
+    .footer-col address a {
+      color: var(--color-or);
+      transition: opacity var(--transition);
+    }
+
+    .footer-col address a:hover { opacity: 0.7; }
+
+    .footer-bottom {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-bottom .mentions {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      color: var(--color-gris);
+      line-height: 1.8;
+    }
+
+    .footer-bottom .reseau-badge {
+      font-family: var(--font-corps);
+      font-size: 10px;
+      color: var(--color-gris);
+      text-align: right;
+      line-height: 1.8;
+    }
+
+    .footer-bottom .reseau-badge span {
+      color: rgba(255,255,255,0.4);
+    }
+
+    /* ============================================================
+       MOBILE
+    ============================================================ */
+    @media (max-width: 900px) {
+      .navbar { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+
+      .hero { padding: 100px 24px 80px; }
+
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .stat-item:nth-child(2) { border-right: none; }
+
+      .about { padding: 72px 24px; }
+      .about-inner { grid-template-columns: 1fr; gap: 48px; }
+      .about-badge { bottom: -16px; right: -8px; }
+
+      .services { padding: 72px 24px; }
+      .services-grid { grid-template-columns: 1fr; }
+
+      .estimation-cta { padding: 72px 24px; }
+
+      .rdv-section { padding: 72px 24px; }
+      .rdv-inner { grid-template-columns: 1fr; gap: 48px; }
+
+      .secteurs { padding: 64px 24px; }
+
+      .temoignages { padding: 72px 24px; }
+      .temoignages-grid { grid-template-columns: 1fr; }
+
+      .partenaire { padding: 64px 24px; }
+      .partenaire-inner { grid-template-columns: 1fr; gap: 40px; }
+
+      .contact { padding: 72px 24px; }
+      .contact-inner { grid-template-columns: 1fr; gap: 48px; }
+      .contact-form { padding: 36px 28px; }
+
+      footer { padding: 48px 24px 28px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+      .footer-bottom { flex-direction: column; }
+      .footer-bottom .reseau-badge { text-align: left; }
+    }
+
+    @media (max-width: 480px) {
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .hero-ctas { flex-direction: column; align-items: center; }
+      .estimation-badges { flex-direction: column; align-items: center; gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <!-- Logo LKMC blanc sur fond sombre — remplacer src par le fichier encodé base64 -->
+      <!-- <img src="LKMC_Accompagnement_Immobilier_LOGO_BLANC.png" alt="LKMC Accompagnement Immobilier" class="logo-nav" /> -->
+      <div class="brand-text">
+        LKMC Accompagnement Immobilier
+        <span>Des solutions sur mesure</span>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">Marion Chabert</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#secteurs">Secteurs</a></li>
+      <li><a href="#temoignages">Avis</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://estimation-marion-chabert-lkmc.netlify.app/" target="_blank" class="nav-cta">Estimer mon bien</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="hero-label">Charente · Charente-Maritime</span>
+      <h1 class="hero-title">
+        L'immobilier,<br /><em>autrement.</em>
+      </h1>
+      <p class="hero-subtitle">
+        Marion Chabert, mandataire immobilier indépendante.<br />
+        Vente, achat, estimation sur Cognac · Angoulême · Jarnac · Saintes et environs.
+      </p>
+      <div class="hero-ctas">
+        <a href="https://estimation-marion-chabert-lkmc.netlify.app/" target="_blank" class="btn-primary">Estimer mon bien</a>
+        <a href="#rdv" class="btn-secondary">Prendre rendez-vous</a>
+      </div>
+    </div>
+    <div class="hero-scroll">Découvrir</div>
+  </section>
+
+  <!-- ============================================================
+       CHIFFRES CLÉS
+  ============================================================ -->
+  <section class="stats">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Indépendante</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">2</div>
+        <div class="stat-label">Départements</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">24h</div>
+        <div class="stat-label">Rappel garanti</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">0</div>
+        <div class="stat-label">Surprise de facturation</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRÉSENTATION
+  ============================================================ -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-visual">
+        <div class="about-visual-frame">
+          <div class="about-visual-placeholder">
+            Photo Marion Chabert<br /><br />
+            <!-- Remplacer par <img src="photo-marion.jpg" alt="Marion Chabert" /> -->
+          </div>
+        </div>
+        <div class="about-badge">
+          Réseau partenaire<br />
+          AV Transaction<br />
+          <small style="font-size:9px;opacity:0.6;">RSAC 920 015 849</small>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Marion Chabert</span>
+        <div class="section-divider"></div>
+        <h2>Une approche<br />sur mesure,<br />un engagement terrain.</h2>
+        <p>
+          Mandataire immobilier indépendante en Charente et Charente-Maritime, j'accompagne
+          vendeurs et acquéreurs avec rigueur, disponibilité et transparence.
+        </p>
+        <p>
+          Mon réseau de partenaires locaux — notaires, courtiers, artisans — me permet de
+          couvrir l'intégralité de votre projet, de l'estimation à la remise des clés.
+        </p>
+        <div class="about-values">
+          <div class="about-value">
+            <div class="about-value-line"></div>
+            <span class="about-value-text">Disponibilité 7j/7 — rappel sous 24h garanti</span>
+          </div>
+          <div class="about-value">
+            <div class="about-value-line"></div>
+            <span class="about-value-text">Estimation gratuite, sans engagement</span>
+          </div>
+          <div class="about-value">
+            <div class="about-value-line"></div>
+            <span class="about-value-text">Ancrage local Charente depuis 2021</span>
+          </div>
+          <div class="about-value">
+            <div class="about-value-line"></div>
+            <span class="about-value-text">Agent commercial — carte T AV Transaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES
+  ============================================================ -->
+  <section class="services" id="services">
+    <div class="services-header">
+      <span class="section-tag">Mes services</span>
+      <div class="section-divider"></div>
+      <h2>Des solutions adaptées<br />à chaque projet.</h2>
+      <p>Transaction classique, accompagnement vendeur à forfait ou gestion locative — je m'adapte à votre situation.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M3 9.5L12 3l9 6.5V21H3V9.5z"/><path d="M9 21V12h6v9"/>
+        </svg>
+        <h3>Vente immobilière</h3>
+        <p>
+          Estimation précise, stratégie de mise en vente, diffusion multi-canaux, visites
+          qualifiées, négociation et suivi jusqu'à la signature chez le notaire.
+        </p>
+        <a href="#contact" class="service-link">En savoir plus</a>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/>
+        </svg>
+        <h3>Recherche acquéreur</h3>
+        <p>
+          Définition de votre projet, sélection de biens ciblés, visites accompagnées,
+          aide à la négociation et coordination avec votre courtier partenaire.
+        </p>
+        <a href="#contact" class="service-link">En savoir plus</a>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
+        </svg>
+        <h3>Estimation gratuite</h3>
+        <p>
+          Analyse comparative de marché, visite du bien, rapport d'estimation détaillé.
+          Sans engagement, sous 48h après la visite. Disponible sur tout le secteur Charente.
+        </p>
+        <a href="https://estimation-marion-chabert-lkmc.netlify.app/" target="_blank" class="service-link">Déposer ma demande</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ESTIMATION CTA
+  ============================================================ -->
+  <section class="estimation-cta" id="estimation">
+    <div class="section-divider"></div>
+    <h2>Quelle est la valeur<br /><em>de votre bien ?</em></h2>
+    <p>
+      Remplissez le formulaire en ligne. Marion Chabert vous rappelle sous 24h
+      pour convenir d'un rendez-vous d'estimation sur place.
+    </p>
+    <div class="estimation-badges">
+      <span class="est-badge">Rappel sous 24h</span>
+      <span class="est-badge">100% gratuit</span>
+      <span class="est-badge">Sans engagement</span>
+      <span class="est-badge">Expert local Charente</span>
+    </div>
+    <a href="https://estimation-marion-chabert-lkmc.netlify.app/" target="_blank" class="btn-primary">Estimer mon bien gratuitement</a>
+  </section>
+
+  <!-- ============================================================
+       RENDEZ-VOUS / CALENDLY
+  ============================================================ -->
+  <section class="rdv-section" id="rdv">
+    <div class="rdv-inner">
+      <div class="rdv-text">
+        <span class="section-tag">Prise de rendez-vous</span>
+        <div class="section-divider" style="margin:0 0 28px;"></div>
+        <h2>Échangeons sur<br />votre projet.</h2>
+        <p>
+          Un premier échange téléphonique ou en visio, sans engagement, pour cerner
+          votre situation et vous orienter vers la solution la plus adaptée.
+        </p>
+        <div class="rdv-steps">
+          <div class="rdv-step">
+            <div class="step-num">01</div>
+            <div class="step-content">
+              <h4>Choisissez un créneau</h4>
+              <p>Calendrier en ligne mis à jour en temps réel.</p>
+            </div>
+          </div>
+          <div class="rdv-step">
+            <div class="step-num">02</div>
+            <div class="step-content">
+              <h4>Décrivez votre projet</h4>
+              <p>Quelques informations pour préparer notre échange.</p>
+            </div>
+          </div>
+          <div class="rdv-step">
+            <div class="step-num">03</div>
+            <div class="step-content">
+              <h4>Confirmation immédiate</h4>
+              <p>Rappel par email et SMS avant notre rendez-vous.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="calendly-embed">
+        <p>Sélectionnez votre créneau directement dans l'agenda.</p>
+        <!-- Intégrer le widget Calendly ci-dessous -->
+        <div id="calendly-inline" style="min-height:400px; background:var(--color-creme); display:flex; align-items:center; justify-content:center;">
+          <p style="font-family:var(--font-titre);font-style:italic;color:var(--color-gris);font-size:15px;">Chargement du calendrier…</p>
+        </div>
+        <a href="https://calendly.com/marion-chabert" target="_blank" class="btn-primary" style="margin-top:24px;display:inline-block;">Ouvrir l'agenda</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calendly script — remplacer l'URL par votre lien Calendly -->
+  <script>
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://assets.calendly.com/assets/external/widget.js';
+      s.onload = function() {
+        if (typeof Calendly !== 'undefined') {
+          Calendly.initInlineWidget({
+            url: 'https://calendly.com/marion-chabert',
+            parentElement: document.getElementById('calendly-inline'),
+            prefill: {},
+            utm: {}
+          });
+        }
+      };
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <!-- ============================================================
+       SECTEURS GÉOGRAPHIQUES
+  ============================================================ -->
+  <section class="secteurs" id="secteurs">
+    <div class="secteurs-inner">
+      <span class="section-tag">Zone d'intervention</span>
+      <div class="section-divider"></div>
+      <h2>Cognac · Angoulême · Jarnac<br />Charente · Charente-Maritime</h2>
+      <div class="secteurs-list">
+        <span class="secteur-pill active">Cognac</span>
+        <span class="secteur-pill">Angoulême</span>
+        <span class="secteur-pill">Jarnac</span>
+        <span class="secteur-pill">Saintes</span>
+        <span class="secteur-pill">Royan</span>
+        <span class="secteur-pill">Saint-Jean-d'Angély</span>
+        <span class="secteur-pill">Barbezieux</span>
+        <span class="secteur-pill">Jonzac</span>
+        <span class="secteur-pill">Charente-Maritime</span>
+        <span class="secteur-pill">Charente</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TÉMOIGNAGES
+  ============================================================ -->
+  <section class="temoignages" id="temoignages">
+    <div class="temoignages-header">
+      <span class="section-tag">Avis clients</span>
+      <div class="section-divider"></div>
+      <h2>Ils m'ont fait confiance.</h2>
+    </div>
+    <div class="temoignages-grid">
+
+      <div class="temoignage-card">
+        <div class="temoignage-quote">"</div>
+        <div class="stars">★★★★★</div>
+        <p class="temoignage-text">
+          Marion a su nous guider tout au long de la vente de notre maison à Cognac.
+          Réactive, professionnelle, et d'une grande honnêteté sur les prix du marché.
+        </p>
+        <div class="temoignage-author">
+          <strong>Sophie & Pierre M.</strong>
+          <span>Vendeurs — Cognac (16100)</span>
+        </div>
+      </div>
+
+      <div class="temoignage-card">
+        <div class="temoignage-quote">"</div>
+        <div class="stars">★★★★★</div>
+        <p class="temoignage-text">
+          Une professionnelle à l'écoute, disponible et rigoureuse. Notre achat à Jarnac
+          s'est déroulé sans accroc grâce à son accompagnement de bout en bout.
+        </p>
+        <div class="temoignage-author">
+          <strong>Famille Dupont</strong>
+          <span>Acquéreurs — Jarnac (16200)</span>
+        </div>
+      </div>
+
+      <div class="temoignage-card">
+        <div class="temoignage-quote">"</div>
+        <div class="stars">★★★★★</div>
+        <p class="temoignage-text">
+          Estimation rapide et précise, alignée avec les ventes notariales du secteur.
+          Marion connaît parfaitement le marché charentais. Je recommande sans hésiter.
+        </p>
+        <div class="temoignage-author">
+          <strong>Laurent B.</strong>
+          <span>Estimation — Angoulême (16000)</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PARTENARIAT OBONTAUX
+  ============================================================ -->
+  <section class="partenaire" id="partenaire">
+    <div class="partenaire-inner">
+      <div class="partenaire-text">
+        <span class="section-tag">Partenaire financement</span>
+        <h2>Sécuriser votre bien,<br />c'est aussi sécuriser<br />son financement.</h2>
+        <p>
+          En partenariat avec Obontaux, courtier en crédit immobilier, je vous propose
+          un accompagnement complet : du projet à l'acte authentique.
+        </p>
+        <p>
+          Obtenez la meilleure offre de prêt grâce à un courtier indépendant qui
+          négocie pour vous auprès des banques partenaires.
+        </p>
+        <a href="#contact" class="btn-primary" style="margin-top:28px;display:inline-block;">Nous contacter</a>
+      </div>
+      <div class="partenaire-visual">
+        <!-- Logo LKMC blanc -->
+        <div class="partenaire-logo-name">LKMC</div>
+        <div class="partenaire-logo-sub">Accompagnement Immobilier</div>
+        <div class="partenaire-divider"></div>
+        <div class="partenaire-logo-name" style="font-size:20px;opacity:0.6;">Obontaux</div>
+        <div class="partenaire-logo-sub" style="margin-bottom:0;">Courtage en crédit immobilier</div>
+        <div class="partenaire-divider" style="margin-top:28px;"></div>
+        <p class="partenaire-quote">
+          Sécuriser un projet immobilier, c'est aussi sécuriser son financement.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+  ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-text">
+        <span class="section-tag">Me contacter</span>
+        <div class="section-divider" style="margin:0 0 24px;"></div>
+        <h2>Parlons de votre projet.</h2>
+        <p>
+          Disponible 7j/7 pour échanger sur votre projet immobilier en Charente
+          ou Charente-Maritime. Réponse garantie sous 24h.
+        </p>
+        <div class="contact-infos">
+          <div class="contact-info-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.5 19.79 19.79 0 01.1 2.86 2 2 0 012.11.68h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.37a16 16 0 006.72 6.72l1.06-1.35a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0121.9 16l.02.92z"/>
+              </svg>
+            </div>
+            <div class="ci-text">
+              <strong>Téléphone</strong>
+              <a href="tel:+33619286251">06 19 28 62 51</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div class="ci-text">
+              <strong>Email</strong>
+              <a href="mailto:marion.chabert@lkmc-accompagnement.com">marion.chabert@lkmc-accompagnement.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div class="ci-text">
+              <strong>Zone d'intervention</strong>
+              <span>Cognac · Angoulême · Jarnac<br />Charente · Charente-Maritime</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Envoyer un message</h3>
+        <!-- Formulaire Formspree — remplacer ACTION par votre endpoint Formspree -->
+        <form action="https://formspree.io/f/VOTRE_ID_FORMSPREE" method="POST" id="contact-form">
+          <div class="form-group">
+            <label for="prenom">Prénom *</label>
+            <input type="text" id="prenom" name="prenom" required placeholder="Votre prénom" />
+          </div>
+          <div class="form-group">
+            <label for="nom">Nom *</label>
+            <input type="text" id="nom" name="nom" required placeholder="Votre nom" />
+          </div>
+          <div class="form-group">
+            <label for="telephone">Téléphone *</label>
+            <input type="tel" id="telephone" name="telephone" required placeholder="06 XX XX XX XX" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.fr" />
+          </div>
+          <div class="form-group">
+            <label for="projet">Votre projet *</label>
+            <select id="projet" name="projet" required>
+              <option value="">Sélectionner</option>
+              <option>Je souhaite vendre</option>
+              <option>Je recherche un bien</option>
+              <option>Estimation uniquement</option>
+              <option>Autre demande</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Décrivez votre projet en quelques mots…"></textarea>
+          </div>
+          <button type="submit" class="form-submit">Envoyer ma demande</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <!-- Logo LKMC blanc — décommenter une fois le fichier PNG disponible -->
+        <!-- <img src="LKMC_Accompagnement_Immobilier_LOGO_BLANC.png" alt="LKMC Accompagnement Immobilier" style="height:48px;margin-bottom:16px;" /> -->
+        <div class="brand-name">LKMC Accompagnement Immobilier</div>
+        <div class="brand-tag">Des solutions sur mesure</div>
+        <p>
+          Mandataire immobilier indépendante en Charente et Charente-Maritime.
+          Vente, achat, estimation — un accompagnement personnalisé de A à Z.
+        </p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Instagram">IG</a>
+          <a href="#" class="social-link" aria-label="Facebook">FB</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">LI</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#about">Marion Chabert</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#secteurs">Secteurs</a></li>
+          <li><a href="#temoignages">Avis clients</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          Marion Chabert<br />
+          <a href="tel:+33619286251">06 19 28 62 51</a><br />
+          <a href="mailto:marion.chabert@lkmc-accompagnement.com">marion.chabert@lkmc-accompagnement.com</a><br /><br />
+          Cognac · Angoulême · Jarnac<br />
+          Charente · Charente-Maritime
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="mentions">
+        Marion Chabert · Agent commercial indépendant<br />
+        Carte professionnelle de transaction détenue par AV Transaction<br />
+        RSAC Angoulême 920 015 849 · Conforme loi Hoguet du 2 janvier 1970
+      </div>
+      <div class="reseau-badge">
+        <span>Réseau partenaire</span><br />
+        AV Transaction<br />
+        <span style="font-size:9px;">Carte T détenue par AV Transaction</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+  ============================================================ -->
+  <script>
+    // Hamburger menu
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    if (hamburger && navLinks) {
+      hamburger.addEventListener('click', function() {
+        navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        navLinks.style.flexDirection = 'column';
+        navLinks.style.position = 'absolute';
+        navLinks.style.top = '72px';
+        navLinks.style.left = '0';
+        navLinks.style.right = '0';
+        navLinks.style.background = 'var(--color-noir)';
+        navLinks.style.padding = '20px 24px 28px';
+        navLinks.style.gap = '16px';
+        navLinks.style.borderTop = '1px solid rgba(255,255,255,0.07)';
+      });
+    }
+
+    // Formspree AJAX
+    const form = document.getElementById('contact-form');
+    if (form) {
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const btn = form.querySelector('.form-submit');
+        btn.textContent = 'Envoi en cours…';
+        btn.disabled = true;
+        try {
+          const res = await fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { 'Accept': 'application/json' }
+          });
+          if (res.ok) {
+            btn.textContent = 'Message envoyé — Marion vous rappelle sous 24h.';
+            btn.style.background = 'var(--color-vert)';
+            btn.style.borderColor = 'var(--color-vert)';
+            btn.style.color = 'var(--color-blanc)';
+            form.reset();
+          } else {
+            btn.textContent = 'Erreur — veuillez réessayer ou appeler le 06 19 28 62 51';
+            btn.disabled = false;
+          }
+        } catch {
+          btn.textContent = 'Erreur réseau — veuillez réessayer';
+          btn.disabled = false;
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
